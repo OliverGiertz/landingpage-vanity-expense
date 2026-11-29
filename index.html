@@ -25,13 +25,14 @@
     a{color:var(--fg);text-decoration:none}
     .wrap{max-width:1100px;margin:0 auto;padding:20px}
     .hero{position:relative;border-radius:20px;overflow:hidden;background:#000}
-    .hero img{width:100%;height:440px;object-fit:cover;opacity:.55;display:block}
-    .hero .overlay{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;padding:28px 24px 24px}
+    .hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.55;display:block}
+    .hero .overlay{position:relative;min-height:440px;display:flex;flex-direction:column;justify-content:center;padding:28px 24px 24px}
     .eyebrow{letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:600;margin-bottom:6px}
     h1{font-size:clamp(28px,4vw,44px);line-height:1.1;margin:.2em 0 .3em}
     h2,h3{margin:.2em 0 .4em}
     .sub{max-width:60ch;color:#d1d5db}
     .cta{margin-top:18px;display:flex;gap:12px;flex-wrap:wrap}
+    .hero .platforms{margin:8px 0 0;color:#d1d5db}
     .btn{background:var(--brand);color:#fff;padding:12px 18px;border-radius:12px;font-weight:700;display:inline-flex;align-items:center;gap:10px}
     .btn.secondary{background:#374151}
     .grid{display:grid;gap:18px;margin-top:28px}
@@ -69,6 +70,7 @@
           </a>
           <a class="btn secondary" id="secondaryCta" href="#features"><span>Mehr erfahren</span></a>
         </div>
+        <p class="caption platforms">Für iPhone und iPad · Deutsch und Englisch</p>
       </div>
     </section>
 
@@ -101,7 +103,7 @@
       <div class="card">
         <h3 style="margin-top:0" id="infoTitle">Was ist neu?</h3>
         <div id="infoBody">
-          <p>Verbesserte Auswertung, Karten-Pins & optimierte Eintragsmaske.</p>
+          <p>Neues Design mit vier Tabs, schnellere Erfassung und Unterstützung für Englisch.</p>
         </div>
         <div class="badges" style="margin-top:10px">
           <a class="btn secondary" id="storeCta" href="https://vanityontour.de/landing" target="_blank" rel="noopener">Zum App-Link</a>
