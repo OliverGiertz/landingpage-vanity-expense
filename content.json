@@ -77,12 +77,6 @@
       ]
     },
     {
-      "date": "2026-03-17",
-      "notes": [
-        "Stabilitaetsverbesserungen und Optimierungen."
-      ]
-    },
-    {
       "version": "2.7.1",
       "date": "2026-03-12",
       "notes": [
@@ -99,12 +93,6 @@
       "date": "2026-03-09",
       "notes": [
         "Technische Verbesserungen für mehr Stabilität und Zuverlässigkeit. Das Backup-System wurde grundlegend überarbeitet und läuft nun stabiler im Hintergrund. Außerdem wurden interne Qualitätsmaßnahmen eingeführt, die zukünftige Updates robuster machen."
-      ]
-    },
-    {
-      "date": "2026-03-08",
-      "notes": [
-        "Stabilitaetsverbesserungen und Optimierungen."
       ]
     },
     {
