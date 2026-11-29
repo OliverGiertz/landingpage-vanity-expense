@@ -66,78 +66,78 @@
       "version": "3.0.12",
       "date": "2026-03-18",
       "notes": [
-        "- Wartungsintervalle für Fahrzeugverfolgung",
-        "- Fälligkeits-Ampel in Tab-Leiste",
-        "- Home-Screen-Widget für Ausgaben",
-        "- Suche in Ausgabenliste optimiert",
-        "- Gas- und Ver-/Entsorgungsstationen farbige Pins",
-        "- Neuer Zeitraum-Filter \"3 Monate\"",
-        "- Automatische Auslagerung großer Belegfotos",
-        "- Korrekte Verbrauchsberechnung bei Teilbetankungen"
+        "Wartungsintervalle für Fahrzeugverfolgung",
+        "Fälligkeits-Ampel in Tab-Leiste",
+        "Home-Screen-Widget für Ausgaben",
+        "Suche in Ausgabenliste optimiert",
+        "Gas- und Ver-/Entsorgungsstationen farbige Pins",
+        "Neuer Zeitraum-Filter \"3 Monate\"",
+        "Automatische Auslagerung großer Belegfotos",
+        "Korrekte Verbrauchsberechnung bei Teilbetankungen"
       ]
     },
     {
       "date": "2026-03-17",
       "notes": [
-        "- Stabilitaetsverbesserungen und Optimierungen."
+        "Stabilitaetsverbesserungen und Optimierungen."
       ]
     },
     {
       "version": "2.7.1",
       "date": "2026-03-12",
       "notes": [
-        "- Was ist neu in Version 2.7.1",
-        "- Neue Ausgabenliste",
-        "- Alle erfassten Einträge jetzt zentral im neuen Tab „Ausgaben\" im Blick – Tankbelege, Gas, Ver-/Entsorgung und sonstige Kosten in einer gemeinsamen, nach Datum sortierten Liste. Einträge lassen sich direkt antippen und bearbeiten. Fehleingaben können per Swipe gelöscht werden – ein Bestätigungsdialog schützt vor versehentlichem Datenverlust.",
-        "- Filteroptionen für Eintragstyp, Zeitraum und eigene Kategorien helfen dabei, schnell den richtigen Eintrag zu finden.",
-        "- Verbesserte Auswertung",
-        "- Die Auswertungsansicht unterstützt jetzt flexible Zeitraumfilter mit Schnellauswahlen (Monat, Quartal, Jahr) sowie einem frei wählbaren Datumsbereich. Alle selbst angelegten Kategorien erscheinen direkt als Filteroptionen – Charts und Summen aktualisieren sich sofort bei der Auswahl."
+        "Was ist neu in Version 2.7.1",
+        "Neue Ausgabenliste",
+        "Alle erfassten Einträge jetzt zentral im neuen Tab „Ausgaben\" im Blick – Tankbelege, Gas, Ver-/Entsorgung und sonstige Kosten in einer gemeinsamen, nach Datum sortierten Liste. Einträge lassen sich direkt antippen und bearbeiten. Fehleingaben können per Swipe gelöscht werden – ein Bestätigungsdialog schützt vor versehentlichem Datenverlust.",
+        "Filteroptionen für Eintragstyp, Zeitraum und eigene Kategorien helfen dabei, schnell den richtigen Eintrag zu finden.",
+        "Verbesserte Auswertung",
+        "Die Auswertungsansicht unterstützt jetzt flexible Zeitraumfilter mit Schnellauswahlen (Monat, Quartal, Jahr) sowie einem frei wählbaren Datumsbereich. Alle selbst angelegten Kategorien erscheinen direkt als Filteroptionen – Charts und Summen aktualisieren sich sofort bei der Auswahl."
       ]
     },
     {
       "version": "2.5.1",
       "date": "2026-03-09",
       "notes": [
-        "- Technische Verbesserungen für mehr Stabilität und Zuverlässigkeit. Das Backup-System wurde grundlegend überarbeitet und läuft nun stabiler im Hintergrund. Außerdem wurden interne Qualitätsmaßnahmen eingeführt, die zukünftige Updates robuster machen."
+        "Technische Verbesserungen für mehr Stabilität und Zuverlässigkeit. Das Backup-System wurde grundlegend überarbeitet und läuft nun stabiler im Hintergrund. Außerdem wurden interne Qualitätsmaßnahmen eingeführt, die zukünftige Updates robuster machen."
       ]
     },
     {
       "date": "2026-03-08",
       "notes": [
-        "- Stabilitaetsverbesserungen und Optimierungen."
+        "Stabilitaetsverbesserungen und Optimierungen."
       ]
     },
     {
       "version": "2.4.1",
       "date": "2026-03-05",
       "notes": [
-        "- Version 2.4.1 – Stabilitäts- und Performance-Update",
-        "- Diese Version enthält ausschließlich technische Verbesserungen unter der Haube – keine Änderungen am Design oder den Funktionen.",
-        "- Schnellere Analyse-Ansicht: Daten werden jetzt im Hintergrund geladen, kein Ruckeln mehr beim Öffnen",
-        "- Fehlerbehebung: Beleg-Funktion in der Bearbeitung von Ver-/Entsorgungseinträgen war nicht sichtbar – korrigiert",
-        "- Verbesserte Code-Qualität und automatisierte Tests für zukünftige Updates"
+        "Version 2.4.1 – Stabilitäts- und Performance-Update",
+        "Diese Version enthält ausschließlich technische Verbesserungen unter der Haube – keine Änderungen am Design oder den Funktionen.",
+        "Schnellere Analyse-Ansicht: Daten werden jetzt im Hintergrund geladen, kein Ruckeln mehr beim Öffnen",
+        "Fehlerbehebung: Beleg-Funktion in der Bearbeitung von Ver-/Entsorgungseinträgen war nicht sichtbar – korrigiert",
+        "Verbesserte Code-Qualität und automatisierte Tests für zukünftige Updates"
       ]
     },
     {
       "version": "2.3.3",
       "date": "2026-03-04",
       "notes": [
-        "- Version 2.3.3",
-        "- Verbesserte App-Stabilität (Crash-Risiko durch unsichere Typcasts behoben)",
-        "- Automatisches Backup funktioniert jetzt korrekt",
-        "- Backup-Ordner werden nach Sicherung aufgeräumt",
-        "- Privacy Manifest für App Store Compliance hinzugefügt"
+        "Version 2.3.3",
+        "Verbesserte App-Stabilität (Crash-Risiko durch unsichere Typcasts behoben)",
+        "Automatisches Backup funktioniert jetzt korrekt",
+        "Backup-Ordner werden nach Sicherung aufgeräumt",
+        "Privacy Manifest für App Store Compliance hinzugefügt"
       ]
     },
     {
       "version": "2.3.2",
       "date": "2025-11-13",
       "notes": [
-        "- Neu: Erfolgshinweis (Toast) nach dem Speichern in allen Formularen.",
-        "- Tank: Kompakte Kennzahlen – „⌀ seit letztem“, „Gesamt“, „Trend“, „Kosten/100 km“ und Reichweite (bei gepflegtem Tankvolumen).",
-        "- Profil: Neues Feld „Tankvolumen (Liter)“ zur Reichweitenschätzung.",
-        "- Besser: Deutsche Zahlen- und Währungsdarstellung (Tausenderpunkt, Komma).",
-        "- Wartung: Version auf 2.3.2 angehoben und Changelog gepflegt."
+        "Neu: Erfolgshinweis (Toast) nach dem Speichern in allen Formularen.",
+        "Tank: Kompakte Kennzahlen – „⌀ seit letztem“, „Gesamt“, „Trend“, „Kosten/100 km“ und Reichweite (bei gepflegtem Tankvolumen).",
+        "Profil: Neues Feld „Tankvolumen (Liter)“ zur Reichweitenschätzung.",
+        "Besser: Deutsche Zahlen- und Währungsdarstellung (Tausenderpunkt, Komma).",
+        "Wartung: Version auf 2.3.2 angehoben und Changelog gepflegt."
       ]
     },
     {

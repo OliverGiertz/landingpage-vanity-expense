@@ -31,7 +31,7 @@ const esc = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, 
 
 function noteLines(text) {
   return (text || "").split(/\r?\n/).map((l) => l.trim()).filter(Boolean)
-    .map((l) => l.replace(/^[-*•]\s*/, ""));
+    .map((l) => l.replace(/^(?:[-*]\s+|•\s*)/, ""));
 }
 
 async function main() {
@@ -50,7 +50,7 @@ async function main() {
   }
   const lines = noteLines(entry.releaseNotes);
   const date = (entry.currentVersionReleaseDate || new Date().toISOString()).slice(0, 10);
-  content.changelog.unshift({ version: entry.version, date, notes: lines.map((l) => `- ${l}`) });
+  content.changelog.unshift({ version: entry.version, date, notes: lines });
   const [y, m, d] = date.split("-");
   content.lastUpdated = `${d}.${m}.${y}`;
   content.info = {

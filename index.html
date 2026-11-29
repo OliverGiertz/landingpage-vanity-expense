@@ -194,7 +194,7 @@
                 <strong>v${esc(entry.version)}</strong>
                 <span class="caption"> – ${esc(entry.date)}</span>
                 ${entry.notes && entry.notes.length
-                  ? `<ul style="margin:6px 0 0 18px">${entry.notes.map(n => `<li>${esc(n)}</li>`).join('')}</ul>`
+                  ? `<ul style="margin:6px 0 0;padding-inline-start:24px">${entry.notes.map(n => `<li>${esc(n.replace(/^(?:[-*]\s+|•\s*)/, ''))}</li>`).join('')}</ul>`
                   : ''
                 }
               </div>
