@@ -27,8 +27,7 @@ jobs:
       SSH_HOST: 88.99.209.207
       # Seit 24.10.2026 eigene Subdomain; app.vanityontour.de ist jetzt die
       # Übersicht aller Apps (Repo landingpage-apps) und leitet alte Pfade hierher.
-      SSH_USER: vanityontour-expense
-      DEPLOY_PATH: /home/vanityontour-expense/htdocs/expense.vanityontour.de
+      SSH_USER: deploy-expense
       SITE: https://expense.vanityontour.de
     steps:
       - name: Checkout
@@ -84,7 +83,7 @@ jobs:
             --exclude '.well-known/acme-challenge/' \
             --exclude '.deployed_*' \
             -e "ssh -i ~/.ssh/deploy -o UserKnownHostsFile=~/.ssh/known_hosts -o BatchMode=yes" \
-            ./ "$SSH_USER@$SSH_HOST:$DEPLOY_PATH/"
+            ./ "$SSH_USER@$SSH_HOST:./"
 
       - name: Verify the live site carries what the repository holds
         # Ohne diesen Schritt waere der Job gruen, sobald rsync mit 0 endet –
